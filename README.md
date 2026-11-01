@@ -5,6 +5,7 @@
   <a href="https://arxiv.org/abs/2608.30949"><img src="https://img.shields.io/badge/EMNLP-2026-blue.svg" alt="EMNLP 2026"></a>
   <a href="https://seokwon99.github.io/Multi3IR/"><img src="https://img.shields.io/badge/Project-Page-3b5bdb.svg" alt="Project Page"></a>
   <a href="https://huggingface.co/datasets/seokwon99/Multi3IR"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Multi%C2%B3IR--Bench-FFD21E" alt="Multi³IR-Bench on Hugging Face"></a>
+  <a href="https://huggingface.co/spaces/seokwon99/Multi3IR-Leaderboard"><img src="https://img.shields.io/badge/%F0%9F%8F%86%20Leaderboard-Multi%C2%B3IR-2ea44f" alt="Multi³IR Leaderboard"></a>
 </p>
 
 <p align="center">
@@ -12,6 +13,10 @@
 </p>
 
 <h5 align="center">If you find this project useful, please consider giving it a star ⭐.</h5>
+
+## 🔥 News
+
+- **2026-11-02**: The [Multi³IR Leaderboard](https://huggingface.co/spaces/seokwon99/Multi3IR-Leaderboard) is live. Score a top-100 run on the 1,039 test queries in the browser (HC@k, nDCG@10, Recall@10) and submit it to be listed.
 
 ## 💡 Overview
 
